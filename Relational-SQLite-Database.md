@@ -3,6 +3,9 @@ The database is included in SQLite3 format, it can be accessed using a number of
 
 The advantage to a relational database format is that it allows you to make advanced SQL queries to explore not just the data, but the links between the entities and attributes contained within the database.
 
+This means that statistics, such as totals, averages and counts are not stored in the database. If you wish to find out any of these aggregates statistics you must use a SQL query. Some examples are listed below.
+
+
 # Example Queries
 
 ### Finding The Candidates Within A Constituency
