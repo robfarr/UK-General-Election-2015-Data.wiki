@@ -34,6 +34,8 @@ The relational SQLite database contains the following relations:
 
 _* represents the relations primary key, full foreign key support is enabled._
 
+For more information about the database, see the [Relational SQLite Database](https://github.com/robfarr/UK-General-Election-2015-Data/wiki/Relational-SQLite-Database) wiki page.
+
 
 ### Note:
 * You must have an internet connection and access to BBC UK news.
