@@ -1,1 +1,0 @@
-[Github Pages](http://robfarr.github.io/UK-General-Election-2015-Data/)
