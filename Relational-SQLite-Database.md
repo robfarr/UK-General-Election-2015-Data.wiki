@@ -60,5 +60,28 @@ This will return a response similar to:
     
      50361
 
+### Finding The Unreturned Deposits For Each Party
+This snippet will return the value of the unreturned deposits for each party. A [deposit](http://www.parliament.uk/site-information/glossary/deposit/) of £500 is required for each candidate, this is returned if they secure at least 5% of the vote share in their constituency.
+
+    SELECT Candidate.Party, "£" || (COUNT(Candidate.Name) * 500)
+    FROM Candidate
+    WHERE Candidate.Share <= 5
+    GROUP BY Candidate.Party
+    ORDER BY COUNT(Candidate.Name) DESC;
+
+This will return a response similar to:
+
+    +------------------+---------+
+    | Green Party      | £223000 |
+    +------------------+---------+
+    | Liberal Democrat | £173000 |
+    +------------------+---------+
+    | Independent      |  £81500 |
+    +------------------+---------+
+    | TUSC             |  £67000 |
+    +------------------+---------+
+    |       ...        |   ...   |
+
+***
 
 Of course, there are many other uses for the SQLite data format over the flat file CSV and JSON formats.
