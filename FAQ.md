@@ -1,5 +1,5 @@
 # Frequently Asked Questions
-This page lists some questions and answers that have been asked about the data set. If you have any other questions please contact me via twitter ([@helloinvader](https://twitter.com/helloinvader)) or create an issue request with the "Question" tag.
+This page lists some questions and answers that have been asked about the data set. If you have any other questions please contact me via twitter ([@helloinvader](https://twitter.com/helloinvader)) or create an [issue request](https://github.com/robfarr/UK-General-Election-2015-Data/issues/) with the "Question" tag.
 
 <br />
 ***
